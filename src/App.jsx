@@ -129,7 +129,7 @@ function App() {
   className="card shadow m-3 rounded" key={b.id}>
 <img
  src={b.image} alt="" 
- style={{height:250,objectFit:"cover",borderTopRightRadius:5,borderTopLeftRadius:5}}
+ style={{height:250,objectFit:"contain",borderTopRightRadius:5,borderTopLeftRadius:5}}
  />
  <div className='m-2 '>
   <p>{b.title}</p>
